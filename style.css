@@ -1,0 +1,55 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Clock container */
+.clock-box {
+    background: rgba(2, 6, 23, 0.9);
+    padding: 35px 60px;
+    border-radius: 20px;
+    text-align: center;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.7),
+        inset 0 0 20px rgba(56, 189, 248, 0.15);
+}
+
+/* Day name */
+.day {
+    font-size: 40px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* Clock text */
+#clock {
+    font-size: 64px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #e5e7eb;
+
+    text-shadow:
+        0 0 10px rgba(56, 189, 248, 0.5),
+        0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+/* Smooth hover effect */
+.clock-box:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease;
+}
